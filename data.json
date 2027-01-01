@@ -1,0 +1,54 @@
+{
+  "publisher": "Tebiz Group",
+  "source": "База данных Tebiz Group",
+  "license": "CC-BY-4.0",
+  "repo": "tebiz-rynok-avtomobilnykh-akkumulyatorov",
+  "slug": "tebiz-rynok-avtomobilnykh-akkumulyatorov",
+  "hub": "Аккумуляторов",
+  "title": "Анализ рынка автомобильных аккумуляторов в России",
+  "url": "https://tebiz.ru/mi/rynok-avtomobilnykh-akkumulyatorov-v-rossii",
+  "description": "",
+  "version": "2027.1",
+  "generated_at": "2027-01-01T15:00:05+00:00",
+  "market": {
+    "growth_tag": "Стабильный",
+    "import_trend": true,
+    "forecast_tag": "Умеренно позитивный прогноз",
+    "sector": "",
+    "period": "",
+    "pages": "",
+    "updated": "",
+    "price_rub": 109800,
+    "hs6": [],
+    "okpd2": [],
+    "trends": [],
+    "patterns": [],
+    "sections": [],
+    "signals": [
+      {
+        "fact": "Смена режима экспортной деятельности: резкое сжатие внешнего контура отгрузок. Наблюдается переход от умеренной динамики к глубокому падению натуральных объемов.",
+        "level": "B",
+        "code": "EXPORT_CONTRACTION",
+        "year": 2024
+      },
+      {
+        "fact": "Смена ценового режима: выраженное расхождение валютной и рублевой динамики цен импорта. При снижении долларовых цен за период на 16,3%, рублевый эквивалент показал рост на 4,2%.",
+        "level": "B",
+        "code": "PRICE_RUB_USD_DIVERGENCE",
+        "year": 2024
+      },
+      {
+        "fact": "Закрепление структурного плато: сверхвысокая концентрация низко-ценового сегмента (low-priced) в структуре внешнеторговых операций. Режим характеризуется стабильным доминированием эконом-предложений.",
+        "level": "B",
+        "code": "SEGMENT_LOW_END_DOMINANCE",
+        "year": 2024
+      },
+      {
+        "fact": "Закрепление нового режима географической концентрации: формирование устойчивого пула из трех стран-поставщиков, обеспечивающих более 80% импортного потока.",
+        "level": "B",
+        "code": "IMPORT_CONCENTRATION",
+        "year": 2024
+      }
+    ]
+  }
+}
